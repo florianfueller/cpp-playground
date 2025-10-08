@@ -1,0 +1,24 @@
+# Use Clang toolchain
+build --repo_env=CC=clang
+
+# Enable C++23
+build --cxxopt=-std=c++23
+build --host_cxxopt=-std=c++23
+
+# Optimization flags
+build:opt --copt=-O3
+build:opt --copt=-DNDEBUG
+
+# Debug flags
+build:dbg --copt=-g
+build:dbg --copt=-O0
+
+# Show detailed errors
+build --verbose_failures
+
+# Use colors in output
+common --color=yes
+
+# Disable sandboxing on macOS to avoid getconf issues
+build --noincompatible_sandbox_hermetic_tmp
+startup --host_jvm_args=-Dbazel.DigestFunction=SHA256

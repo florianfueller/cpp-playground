@@ -1,0 +1,38 @@
+# Bazel build outputs
+bazel-*
+/bazel-bin
+/bazel-out
+/bazel-testlogs
+/bazel-cpp23-playgroud
+
+# Bazel convenience symlinks
+/dist
+
+# Bazel internal directories
+.bazel
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compilation database
+compile_commands.json
+
+# Output binaries
+/bin/
+/build/
+
+# Temporary files
+*.tmp
+*.bak
